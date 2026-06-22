@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Starville School campus illustration">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a7ab5"/>
+      <stop offset="100%" style="stop-color:#87b5d9"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a9e4a"/>
+      <stop offset="100%" style="stop-color:#3d7a32"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <ellipse cx="1200" cy="120" rx="80" ry="80" fill="#f5e6a3" opacity="0.9"/>
+  <rect y="520" width="1600" height="380" fill="url(#grass)"/>
+  <!-- Main building -->
+  <rect x="500" y="280" width="600" height="240" fill="#c9a227"/>
+  <polygon points="500,280 800,180 1100,280" fill="#1a2b4a"/>
+  <rect x="560" y="340" width="80" height="100" fill="#87b5d9"/>
+  <rect x="680" y="340" width="80" height="100" fill="#87b5d9"/>
+  <rect x="840" y="340" width="80" height="100" fill="#87b5d9"/>
+  <rect x="960" y="340" width="80" height="100" fill="#87b5d9"/>
+  <rect x="740" y="400" width="120" height="120" fill="#f8f6f1"/>
+  <!-- Trees -->
+  <ellipse cx="300" cy="480" rx="60" ry="90" fill="#2d6b28"/>
+  <rect x="285" y="480" width="30" height="60" fill="#5c3d1e"/>
+  <ellipse cx="1300" cy="470" rx="70" ry="100" fill="#2d6b28"/>
+  <rect x="1283" y="470" width="34" height="70" fill="#5c3d1e"/>
+  <!-- Path -->
+  <ellipse cx="800" cy="700" rx="200" ry="40" fill="#d4c9a8" opacity="0.6"/>
+  <text x="800" y="860" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="white" opacity="0.7">Starville Campus</text>
+</svg>
